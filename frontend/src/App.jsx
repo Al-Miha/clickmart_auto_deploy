@@ -22,7 +22,8 @@ function App() {
       <Router>
         <Header />
         <Routes>
-          <Route path="/" element={<Home />} />
+          {/* <Route path="/" element={<Home />} /> */}
+          <Route path="/" element={<Login />} />
           <Route path="/product/:id" element={<ProductDetail />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/checkout" element={<Checkout />} />
@@ -37,7 +38,7 @@ function App() {
           </Route>
           <Route path="/order/success/:id" element={<OrderSuccess />} />
         </Routes>
-        <Footer/>
+        <Footer />
       </Router>
     </>
   );
